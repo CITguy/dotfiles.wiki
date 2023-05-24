@@ -1,5 +1,5 @@
 # dotfiles
-my dot files (integrates with chezmoi CLI util)
+my dot files (integrates with [chezmoi][chezmoi-home] CLI util)
 
 ## Setting up a new machine
 
@@ -29,3 +29,7 @@ my dot files (integrates with chezmoi CLI util)
         [data]
           email = "user@domain"
         ```
+
+
+
+[chezmoi-home]: https://www.chezmoi.io/
